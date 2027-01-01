@@ -17,12 +17,12 @@ Steam Atölyesi exe dosyası kabul etmediği için Atölye sürümünde `TurkceY
 - Bilgisayarınıza Python 3 kurun (python.org; kurulumda "Add python.exe to PATH" seçeneğini işaretleyin) ve modun `arac/TurkceYamaUygula.bat` dosyasını çalıştırın.
 - Ya da buradaki zip'i indirip içindeki `turkce-ceviri/arac/TurkceYama.exe` dosyasını Atölye modunun `arac` klasörüne kopyalayın (mods klasöründe adı `turkce-ceviri` ile başlayan klasör). Sonra `TurkceYamaUygula.bat` dosyasını çalıştırın; exe bulunduğunda Python gerekmez.
 
-## Dosya özetleri (v1.3)
+## Dosya özetleri (v1.4)
 
 Bat dosyaları `TurkceYama.exe`'yi çalıştırmadan önce SHA-256 özetini kontrol eder; tutmazsa exe'yi çalıştırmaz ve Python ile devam eder. Kendiniz kontrol etmek için PowerShell'de `Get-FileHash dosya_adı` yazabilirsiniz.
 
 - `TurkceYama.exe`: `71baf23b18110255e5290af8e7ccd66050892f3bfda381a8f1a16e3e7c95ad3e`
-- `turkce-ceviri.zip`: `aafabc7fbe10cad50c82e3609d8807675e9cb9e8689486d8ef4f8b925fb42793`
+- `turkce-ceviri.zip`: `c61140061fe0c11368a20a8a46068d3682d043f734c94263c4e9012b870c7506`
 
 ## Notlar
 
